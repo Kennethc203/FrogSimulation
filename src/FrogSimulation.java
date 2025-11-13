@@ -8,7 +8,7 @@ public class FrogSimulation {
     }
 
     private int hopDistance(){
-        return (int) ((Math.random() * 101) - 50);
+        return (int) ((Math.random() * 101) - 25);
     }
 
     public boolean simulate(){
